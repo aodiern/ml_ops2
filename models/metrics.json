@@ -1,0 +1,33 @@
+{
+  "selection": "max CV f1_macro on train; test used only after selection",
+  "cv_f1_macro": {
+    "LogReg": 0.7614,
+    "RandomForest": 0.8187,
+    "HistGB": 0.9053,
+    "Voting": 0.9109
+  },
+  "cv_best_params": {
+    "LogReg": {
+      "clf__C": "10.0"
+    },
+    "RandomForest": {
+      "clf__max_depth": "None",
+      "clf__min_samples_leaf": "5",
+      "clf__n_estimators": "400"
+    },
+    "HistGB": {
+      "clf__learning_rate": "0.05",
+      "clf__max_iter": "200",
+      "clf__max_leaf_nodes": "31",
+      "clf__min_samples_leaf": "20"
+    }
+  },
+  "test": {
+    "Voting": {
+      "accuracy": 0.9982,
+      "f1_macro": 0.9709,
+      "f1_weighted": 0.9982
+    }
+  },
+  "winner": "Voting"
+}

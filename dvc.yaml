@@ -1,0 +1,11 @@
+stages:
+  train:
+    cmd: python src/train.py
+    deps:
+      - src/train.py
+      - src/preprocess.py
+      - ml_sampling.py
+      - archive/sleep_debt_screen_time.csv
+    outs:
+      - models/service_bundle.joblib
+      - models/final_metrics.json

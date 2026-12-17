@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python src/train.py
+    deps:
+    - path: archive/sleep_debt_screen_time.csv
+      hash: md5
+      md5: f08c2e6f87cad6f891d25541e429786e
+      size: 1068757
+    - path: ml_sampling.py
+      hash: md5
+      md5: b8d6d88214437d3854f6bef8d429680d
+      size: 2041
+    - path: src/preprocess.py
+      hash: md5
+      md5: 5f1d234f5f05530ba1a4464f41156aeb
+      size: 3274
+    - path: src/train.py
+      hash: md5
+      md5: fe248a420673b271a740fbdcbec6bf86
+      size: 5506
+    outs:
+    - path: models/final_metrics.json
+      hash: md5
+      md5: 1b21fbde2f5fc8c4dd986c8d03be8f1b
+      size: 212
+    - path: models/service_bundle.joblib
+      hash: md5
+      md5: f448c7fa0336b9f8be89fbdd79112a3d
+      size: 20977828
