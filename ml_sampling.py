@@ -1,5 +1,3 @@
-"""Сэмплеры, которые применяются только к обучающей части фолда."""
-
 import numpy as np
 import pandas as pd
 from sklearn.base import BaseEstimator
@@ -9,7 +7,6 @@ class RareClassNoiseAugmenter(BaseEstimator):
     """Добавляет шумовые копии редких классов.
 
     Шум только у непрерывных столбцов (по индексам). One-hot не меняется.
-    В imblearn-Pipeline метод fit_resample вызывается на fit и не трогает тест.
     """
 
     def __init__(self, multipliers=None, noise_scale=0.02, continuous_idx=None, random_state=42):
